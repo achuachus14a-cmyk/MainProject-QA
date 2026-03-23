@@ -1,0 +1,23 @@
+<suite name="AutomationSuite">
+
+    <test name="UserAccountTests">
+
+        <classes>
+         <class name="tests.CommonFeaturesTests"/>
+         <class name="tests.LoginTests"/>
+          <class name="tests.LogoutTests"/>
+           <class name="tests.ForgotPasswordTests"/>
+            <class name="tests.RegistrationTests"/>
+             <class name="tests.RegistrationNegativeTests"/>
+              <class name="tests.ProfileNegativeTests"/>
+               <class name="tests.ProfilePositiveTests"/>
+                <class name="tests.ProductTests"/>
+                 <class name="tests.ProductNegativeTests"/>
+                  <class name="tests.CartTests"/>
+            <class name="tests.CartTests"/>
+            <class name="tests.CheckoutTests"/>
+        </classes>
+
+    </test>
+
+</suite>
